@@ -22,7 +22,7 @@ The same convolutional neural network (CNN) is trained on the CIFAR-10 image cla
 
 | Name | GitHub username |
 | --- | --- |
-| Rania Ettair | `YOUR-GITHUB-USERNAME` |
+| Rania Ettair | rania-collab |
 
 ## Dataset
 
